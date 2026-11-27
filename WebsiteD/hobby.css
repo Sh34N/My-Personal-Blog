@@ -1,0 +1,294 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #1c2830;
+    color: #f3f5f8;
+    min-height: 100vh;
+    background: url(catb.jpg)
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 48px;
+    background: rgba(18, 25, 31, 0.78);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+}
+
+.logo {
+    font-family: "Caveat", cursive;
+    margin: 0;
+    color: #c1e639;
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 28px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    color: #f3f5f8;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.98rem;
+    transition: color 0.2s ease, transform 0.2s ease;
+    display: inline-block;
+}
+
+nav ul li a:hover {
+    color: #f6c453;
+    transform: translateY(-1px);
+}
+
+nav ul li a.active {
+    color: #f6c453;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+.hobby-hero {
+    min-height: calc(100vh - 58px);
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 48px 6vw;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(25, 35, 42, 0.94) 0%,
+            rgba(28, 40, 48, 0.78) 54%,
+            rgba(28, 40, 48, 0.18) 100%
+        ),
+        url("catb.jpg") right center / cover no-repeat;
+}
+
+.hobby-hero-content {
+    max-width: 660px;
+}
+
+.hobby-heading {
+    margin: 0 0 8px;
+    font-family: "Caveat", cursive;
+    font-size: clamp(3rem, 5.2vw, 4.4rem);
+    font-weight: 700;
+    line-height: 1.05;
+    color: #f6c453;
+    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+}
+
+.hobby-name {
+    margin: 0 0 22px;
+    font-size: clamp(1.45rem, 2.5vw, 2.15rem);
+    font-weight: 800;
+    line-height: 1.2;
+    color: #f5f7fa;
+    letter-spacing: -0.01em;
+}
+
+.hobby-paragraph {
+    margin: 0 0 20px;
+    font-size: clamp(1rem, 1.45vw, 1.22rem);
+    font-weight: 400;
+    line-height: 1.55;
+    color: #e1e6ef;
+}
+
+.hobby-paragraph:last-child {
+    margin-bottom: 0;
+}
+
+.container {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 48px 24px 72px;
+}
+
+.interactive-header h2 {
+    margin: 0 0 6px;
+    font-size: 1.65rem;
+    color: #f6c453;
+}
+
+.interactive-header p {
+    margin: 0;
+    color: #c7cedd;
+}
+
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 22px 0 26px;
+}
+
+.filter-btn {
+    padding: 8px 16px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: #141d24;
+    color: #f4f6fb;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s ease, transform 0.2s ease, color 0.2s ease;
+}
+
+.filter-btn:hover {
+    background: #1f2c36;
+    transform: translateY(-1px);
+}
+
+.filter-btn.active {
+    background: #f6c453;
+    color: #111318;
+    border-color: #f6c453;
+}
+
+.hobby-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+    gap: 18px;
+    margin-bottom: 36px;
+}
+
+.hobby-card {
+    background: #141d24;
+    border: 1px solid rgba(255, 255, 255, 0.11);
+    border-radius: 14px;
+    padding: 20px;
+    cursor: pointer;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hobby-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(246, 196, 83, 0.65);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+}
+
+.hobby-tag {
+    display: inline-block;
+    font-size: 0.74rem;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(246, 196, 83, 0.16);
+    color: #f6c453;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    font-weight: 700;
+}
+
+.hobby-card h3 {
+    margin: 0 0 8px;
+    font-size: 1.18rem;
+}
+
+.hobby-note {
+    font-size: 0.94rem;
+    color: #c7cedd;
+    margin: 0;
+    line-height: 1.55;
+}
+
+.hobby-extra {
+    display: none;
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 0.88rem;
+    color: #9be7c4;
+    line-height: 1.5;
+}
+
+.hobby-card.expanded .hobby-extra {
+    display: block;
+}
+
+.add-hobby-box {
+    background: #141d24;
+    border: 1px solid rgba(255, 255, 255, 0.11);
+    border-radius: 14px;
+    padding: 22px;
+}
+
+.add-hobby-box h3 {
+    margin: 0;
+    font-size: 1.25rem;
+}
+
+.add-hobby-form {
+    display: grid;
+    grid-template-columns: 1fr 180px 1fr auto;
+    gap: 12px;
+    margin-top: 14px;
+}
+
+.add-hobby-form input,
+.add-hobby-form select,
+.add-hobby-form button {
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    background: #0e1419;
+    color: #ffffff;
+    font-size: 0.95rem;
+}
+
+.add-hobby-form input:focus,
+.add-hobby-form select:focus {
+    outline: none;
+    border-color: #f6c453;
+}
+
+.add-hobby-form button {
+    background: #f6c453;
+    color: #111318;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+}
+
+(max-width: 780px) {
+    nav {
+        padding: 14px 20px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav ul {
+        gap: 16px;
+    }
+
+    .hobby-hero {
+        align-items: flex-start;
+        padding-top: 36px;
+        background:
+            linear-gradient(
+                180deg,
+                rgba(22, 31, 38, 0.9) 0%,
+                rgba(22, 31, 38, 0.74) 55%,
+                rgba(22, 31, 38, 0.35) 100%
+            ),
+            url("catb.jpg") 78% center / cover no-repeat;
+    }
+
+    .add-hobby-form {
+        grid-template-columns: 1fr;
+    }
+}

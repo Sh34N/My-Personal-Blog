@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>Web</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="main">
+        <nav>
+            <h2 class="logo">SH34N</h2>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="hobby.html">Hobby</a></li>
+                <li><a href="goal.html">Goal</a></li>
+            </ul>
+            <button onlick="video" class="profile-btn" id="profilebtn" aria-label="play video" title="Cilck :D">
+                <img src="profile.jpg" alt="Profile Picture">
+            </button>
+           <div class="video-modal-backdrop" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+    <div class="video-modal-box">
+        <div class="video-modal-header">
+            <h3 class="video-modal-title" id="videoModalTitle">Shean's Video</h3>
+            <button type="button" class="close-modal-btn" id="closeVideoBtn" aria-label="Close pop-up video" title="Close">&times;</button>
+        </div>
+        <video class="video" id="profileVideo" controls playsinline preload="metadata">
+            <source src="wavingcat.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+</div>
+
+<script> 
+    const profileBtn = document.getElementById('profilebtn');
+    const videoModal = document.getElementById('videoModal');
+    const closeVideoBtn = document.getElementById('closeVideoBtn');
+    const profileVideo = document.getElementById('profileVideo');
+
+    function openVideoModal() {
+        videoModal.classList.add('open');
+        profileVideo.currentTime = 0;
+        profileVideo.play().catch(() => {});
+    }
+
+    function closeVideoModal() {
+        videoModal.classList.remove('open');
+        profileVideo.pause();
+        profileVideo.currentTime = 0;
+    }
+
+    profileBtn.addEventListener('click', openVideoModal);
+    closeVideoBtn.addEventListener('click', closeVideoModal);
+    videoModal.addEventListener('click', (e) => {
+        if (e.target === videoModal) closeVideoModal();
+    });
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && videoModal.classList.contains('open')) closeVideoModal();
+    });
+</script>
+
+    </div>
+</div>
+        </nav>
+        <div class="glass-box">
+            <h1 class="glass-text">Hello, I'm Shean</h1>
+  <p class="glass-subtext">Feel free to explore the web i made :D</p>
+        </div>      
+    </div>
+
+
+</body>
+</html>

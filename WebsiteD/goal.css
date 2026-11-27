@@ -1,0 +1,315 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #1c2830;
+    color: #f3f5f8;
+    min-height: 100vh;
+    background: url(catb.jpg);
+}
+
+/* Top navigation bar */
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 48px;
+    background: rgba(18, 25, 31, 0.78);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+}
+
+.logo {
+    font-family: "Caveat", cursive;
+    margin: 0;
+    color: #c1e639;
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 28px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    color: #f3f5f8;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.98rem;
+    transition: color 0.2s ease, transform 0.2s ease;
+    display: inline-block;
+}
+
+nav ul li a:hover {
+    color: #f6c453;
+    transform: translateY(-1px);
+}
+
+nav ul li a.active {
+    color: #f6c453;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+.goal-hero {
+    min-height: calc(100vh - 58px);
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 48px 6vw;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(25, 35, 42, 0.94) 0%,
+            rgba(28, 40, 48, 0.78) 54%,
+            rgba(28, 40, 48, 0.18) 100%
+        ),
+        url("catb.jpg") right center / cover no-repeat;
+}
+
+.goal-hero-content {
+    max-width: 670px;
+}
+
+.goal-heading {
+    margin: 0 0 8px;
+    font-family: "Caveat", cursive;
+    font-size: clamp(3rem, 5.2vw, 4.4rem);
+    font-weight: 700;
+    line-height: 1.05;
+    color: #f6c453;
+    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+}
+
+.goal-name {
+    margin: 0 0 22px;
+    font-size: clamp(1.45rem, 2.5vw, 2.15rem);
+    font-weight: 800;
+    line-height: 1.2;
+    color: #f5f7fa;
+    letter-spacing: -0.01em;
+}
+
+.goal-paragraph {
+    margin: 0 0 18px;
+    font-size: clamp(1rem, 1.42vw, 1.18rem);
+    font-weight: 400;
+    line-height: 1.55;
+    color: #e1e6ef;
+}
+
+.goal-signoff {
+    margin: 0;
+    font-size: clamp(1rem, 1.42vw, 1.18rem);
+    font-weight: 600;
+    line-height: 1.55;
+    color: #f6c453;
+}
+
+.container {
+    max-width: 840px;
+    margin: 0 auto;
+    padding: 48px 24px 72px;
+}
+
+.interactive-header h2 {
+    margin: 0 0 6px;
+    font-size: 1.65rem;
+    color: #f6c453;
+}
+
+.interactive-header p {
+    margin: 0;
+    color: #c7cedd;
+}
+
+.progress-card {
+    background: #141d24;
+    border: 1px solid rgba(255, 255, 255, 0.11);
+    border-radius: 14px;
+    padding: 20px;
+    margin: 22px 0 24px;
+}
+
+.progress-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.progress-track {
+    width: 100%;
+    height: 12px;
+    background: #27323d;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #f6c453, #2ec4b6);
+    transition: width 0.3s ease;
+}
+
+.goal-form {
+    display: grid;
+    grid-template-columns: 1fr 150px auto;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.goal-form input,
+.goal-form select,
+.goal-form button,
+.clear-btn {
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    background: #141d24;
+    color: #ffffff;
+    font-size: 0.95rem;
+}
+
+.goal-form input:focus,
+.goal-form select:focus {
+    outline: none;
+    border-color: #f6c453;
+}
+
+.goal-form button {
+    background: #f6c453;
+    color: #111318;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.goal-form button:hover {
+    opacity: 0.92;
+    transform: translateY(-1px);
+}
+
+.goal-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.goal-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: #141d24;
+    border: 1px solid rgba(255, 255, 255, 0.11);
+    border-radius: 10px;
+    padding: 14px 16px;
+}
+
+.goal-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    cursor: pointer;
+}
+
+.goal-left input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    accent-color: #f6c453;
+    cursor: pointer;
+}
+
+.goal-item.done .goal-text {
+    text-decoration: line-through;
+    opacity: 0.55;
+}
+
+.priority-badge {
+    font-size: 0.74rem;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.priority-high {
+    background: rgba(230, 57, 70, 0.22);
+    color: #ff7582;
+}
+
+.priority-medium {
+    background: rgba(246, 196, 83, 0.22);
+    color: #f6c453;
+}
+
+.priority-low {
+    background: rgba(46, 196, 182, 0.22);
+    color: #67e8dc;
+}
+
+.delete-btn {
+    background: transparent;
+    color: #ff7582;
+    border: 1px solid rgba(255, 117, 130, 0.35);
+    border-radius: 6px;
+    padding: 6px 10px;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.delete-btn:hover {
+    background: #e63946;
+    color: #ffffff;
+    border-color: #e63946;
+}
+
+.footer-actions {
+    margin-top: 18px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.clear-btn {
+    cursor: pointer;
+}
+
+(max-width: 780px) {
+    nav {
+        padding: 14px 20px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav ul {
+        gap: 16px;
+    }
+
+    .goal-hero {
+        align-items: flex-start;
+        padding-top: 36px;
+        background:
+            linear-gradient(
+                180deg,
+                rgba(22, 31, 38, 0.9) 0%,
+                rgba(22, 31, 38, 0.74) 55%,
+                rgba(22, 3

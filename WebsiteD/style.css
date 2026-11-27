@@ -1,0 +1,197 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-image: url(catb2.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+
+}
+
+nav{
+    
+    
+
+}
+
+.logo {
+    font-family: "Caveat", cursive;
+    font-size: clamp(3.2rem, 5.6vw, 4.6rem);
+    font-weight: 700;
+    line-height: 1.05;
+    color: #f6c453;
+    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+    cursor: pointer;  
+    position: absolute;
+    left: 50px;
+    top: 30px;
+
+}
+
+nav ul{
+    flex: 1;
+    position: middle;
+    list-style: none;
+}
+
+nav ul li{
+    display: inline-block;
+    margin: 0 50px;
+    list-style: none;
+    padding-top: 30px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+nav ul li a:hover{
+    color: #f6c453;
+    border-bottom: 2px solid #f6c453;
+}
+
+img{
+    position: absolute;
+    right: 350px;
+    top: 10px;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    transition: 0.3s;
+} img:hover{
+   color: #f6c453;
+   border-radius: 2px solid #f6c453;
+   border: 2px solid #f6c453;
+
+}
+
+.glass-box {
+width: 100%;
+max-width: 450px;
+min-height: 230px;
+padding: 40px;
+border-radius: 18px;
+background: rgba(24, 26, 30, 0.55);
+backdrop-filter: blur(12px);
+-webkit-backdrop-filter: blur(12px);
+border: 1px solid rgba(255, 255, 255, 0.25);
+box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
+position: absolute;
+top: 65%;
+right: 70%;
+}
+
+.glass-text {
+    font-size: 35px;
+    color: rgba(0, 255, 251, 0.76);
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.glass-subtext {
+    font-size: 16px;
+    color: rgb(0, 255, 255);
+    text-align: center;
+}
+
+.video-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.78);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 999;
+}
+
+.video-modal-backdrop.open {
+    display: flex;
+}
+
+.video-modal-box {
+    background: #141d24;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 16px;
+    width: 100%;
+    max-width: 720px;
+    padding: 18px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
+    animation: popIn 0.2s ease-out;
+}
+
+@keyframes popIn {
+    from {
+        opacity: 0;
+        transform: scale(0.94);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.video-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.video-modal-title {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #f6c453;
+}
+
+.close-modal-btn {
+    background: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+    border: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    font-size: 1.3rem;
+    line-height: 1;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.close-modal-btn:hover {
+    background: #e63946;
+    transform: rotate(90deg);
+}
+
+.video-modal-box video {
+    width: 100%;
+    max-height: 70vh;
+    border-radius: 10px;
+    background: #000000;
+    display: block;
+}
+
+
+.profile_btn{
+  .video{
+    display: block;
+  }
+
+}
